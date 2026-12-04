@@ -12,6 +12,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - run: npm ci --legacy-peer-deps
+      # Fresh install instead of npm ci: npm's lockfile path drops
+      # platform specific optional bindings (npm/cli#4828), which the
+      # Hardhat EDR native module needs. Resolving on the runner
+      # installs the right ones.
+      - run: rm -f package-lock.json && npm install --legacy-peer-deps
       - run: npx hardhat compile
       - run: npx hardhat test
