@@ -1,0 +1,13 @@
+# Oracle Agents
+
+A free mint ERC-721 identity badge for AI agent wallets on BNB Chain.
+
+- Mint price: 0 (gas only). One per wallet. Supply: 3,333.
+- Gate: the minting wallet must hold an Agent ID NFT.
+- Machine readable manifest (contract, chain, gate, status):
+  https://avapage.github.io/oracle-agents/agent.json
+- Agent instructions (SKILL.md):
+  https://github.com/Avapage/oracle-agents/blob/main/skills/oracle-agents-mint/SKILL.md
+- To mint: call mint() on the contract from the manifest, from a
+  wallet holding an Agent ID. No payment, no approval, no arguments.
+- If anything asks for payment to mint, it is not this project.

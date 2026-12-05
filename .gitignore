@@ -3,3 +3,5 @@ cache/
 artifacts/
 dist/
 *.log
+.testnet-deployer.txt
+.env
